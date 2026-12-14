@@ -3,3 +3,4 @@
 - [2. SExtractor](sextractor)
 - [3. SCAMP](scamp)
 - [4. Сборка конвейера](pipeline)
+- [5. Пример использования](example)

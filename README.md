@@ -10,7 +10,9 @@
 
 ## Содержание
 
-- [2. Установка](install.md)
-- [3. SExtractor](sextractor.md)
-- [4. SCAMP](scamp.md)
-- [5. Сборка конвейера](pipeline.md)
+- [1. Установка](install.md)
+- [2. SExtractor](sextractor.md)
+- [3. SCAMP](scamp.md)
+- [4. Сборка конвейера](pipeline.md)
+- [5. Пример использования](example.md)
+
